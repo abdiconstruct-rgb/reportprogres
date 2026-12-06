@@ -1003,7 +1003,7 @@ if (el2) {
   if (lateDays > 0) {
     el2.innerHTML =
       '<span style="color:var(--danger); font-weight:700;">⚠ Jatuh Tempo — Terlambat ' + lateDays + ' hari</span><br>' +
-      '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + formatDateShort(dueT2) + '</strong> &middot; Progress aktual: <strong style="color:var(--fg)">' + p + '%</strong></span>';
+      '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + '7 Desember 2026' + '</strong> &middot; Progress aktual: <strong style="color:var(--fg)">' + p + '%</strong></span>';
     el2.style.borderColor = 'rgba(255,82,82,0.25)';
     el2.style.background = 'rgba(255,82,82,0.04)';
   } else if (lateDays === 0) {
@@ -1014,7 +1014,7 @@ if (el2) {
     el2.style.background = 'rgba(255,181,71,0.03)';
   } else {
     el2.innerHTML =
-      '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + formatDateShort(dueT2) + '</strong> &middot; ' + (-lateDays) + ' hari lagi</span>';
+      '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + '7 Desember 2026' + '</strong> &middot; ' + (-lateDays) + ' hari lagi</span>';
   }
 }
 
@@ -1068,7 +1068,7 @@ if (el2) {
     // Footer info: ringkasan termin
     const footerInfo = document.getElementById('terminFooterInfo');
     if (footerInfo) {
-      footerInfo.textContent = '1 dari 4 termin lunas · Progress aktual ' + p + '%';
+      footerInfo.textContent = '1 dari 3 termin lunas · Progress aktual ' + p + '%';
     }
   })();
 
