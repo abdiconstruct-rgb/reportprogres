@@ -505,7 +505,7 @@
         <div class="termin-info">
           <div class="termin-label">
            Termin 1 - 40% (Empat Puluh Persen)
-            <span class="pill-overdue">&#9888; Jatuh Tempo</span>
+             <span class="pill-overdue">&#9888; Waiting Payment</span> 
           </div>
           <div class="termin-desc">
             Pembayaran sebesar <strong>40%</strong> (empat puluh persen), dilaksanakan saat progress pekerjaan lapangan mencapai <strong>30%</strong> (tiga puluh persen) dan akan dilaksanakan sampai dengan <strong>70%</strong> (tujuh puluh persen). Jatuh tempo <strong>7 Desember 2026</strong>.
@@ -1002,7 +1002,7 @@ if (el2) {
 
   if (lateDays > 0) {
     el2.innerHTML =
-      '<span style="color:var(--danger); font-weight:700;">⚠ Jatuh Tempo — Terlambat ' + lateDays + ' hari</span><br>' +
+      '<span style="color:var(--danger); font-weight:700;">⚠ Waiting Payment</span><br>' +
       '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + '7 Desember 2026' + '</strong> &middot; Progress aktual: <strong style="color:var(--fg)">' + p + '%</strong></span>';
     el2.style.borderColor = 'rgba(255,82,82,0.25)';
     el2.style.background = 'rgba(255,82,82,0.04)';
