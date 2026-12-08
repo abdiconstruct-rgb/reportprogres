@@ -1019,32 +1019,14 @@
     }
 
     // TERMIN 2 — Cek jatuh tempo / terlambat
-const el2 = document.getElementById('statusTermin2');
-if (el2) {
-  // 1. Tetapkan tanggal spesifik (Format: YYYY-MM-DD)
-  const fixedDate = new Date('2026-12-07'); 
-  fixedDate.setHours(0, 0, 0, 0); // Menyamakan jam ke 00:00:00 agar hitungan hari akurat
-
-  // 2. Ganti 'today' dengan 'fixedDate'
-  const lateDays = diffDays(fixedDate, dueT2);
-
-  if (lateDays > 0) {
-    el2.innerHTML =
-      '<span style="color:var(--danger); font-weight:700;">⚠ Waiting Payment</span><br>' +
-      '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + '7 Desember 2026' + '</strong> &middot; Progress aktual: <strong style="color:var(--fg)">' + p + '%</strong></span>';
-    el2.style.borderColor = 'rgba(255,82,82,0.25)';
-    el2.style.background = 'rgba(255,82,82,0.04)';
-  } else if (lateDays === 0) {
-    el2.innerHTML =
-      '<span style="color:var(--warning); font-weight:700;">Jatuh tempo hari ini</span><br>' +
-      '<span style="color:var(--fg-dim);">Progress aktual: <strong style="color:var(--fg)">' + p + '%</strong></span>';
-    el2.style.borderColor = 'rgba(255,181,71,0.2)';
-    el2.style.background = 'rgba(255,181,71,0.03)';
-  } else {
-    el2.innerHTML =
-      '<span style="color:var(--fg-dim);">Jatuh tempo: <strong style="color:var(--fg)">' + '7 Desember 2026' + '</strong> &middot; ' + (-lateDays) + ' hari lagi</span>';
-  }
-}
+ const el2 = document.getElementById('statusTermin2');
+    if (el1) {
+      el1.innerHTML =
+        '<span style="color:var(--success); font-weight:700;">✓ Pembayaran Lunas</span><br>' +
+        '<span style="color:var(--fg-dim);">Dibayar: <strong style="color:var(--fg)">' + '7 Desember 2026' + '</strong> &middot; Progress aktual: <strong style="color:var(--fg)">' + p + '%</strong></span>';
+      el1.style.borderColor = 'rgba(95,208,126,0.2)';
+      el1.style.background = 'rgba(95,208,126,0.03)';
+    }
 
 
     // TERMIN 3 — Cek mendekati / akan datang / jatuh tempo
